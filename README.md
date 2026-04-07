@@ -1,6 +1,6 @@
 # Probabilistic Language Models — NLP Workshop
 
-**Course:** PROG8245 — Building Blocks for AI Agents  
+**Course:** PROG8245 — Machine Learning Programming  
 **Student:** Muthuraj Jayakumar  
 **Date:** April 2026
 
