@@ -1,7 +1,7 @@
 # Probabilistic Language Models — NLP Workshop
 
 **Course:** PROG8245 — Machine Learning Programming  
-**Student:** Muthuraj Jayakumar  
+**Student:** Lohith Reddy Danda 
 **Date:** April 2026
 
 ---
